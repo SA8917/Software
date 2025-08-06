@@ -1,0 +1,29 @@
+{
+    "users": {
+        "SMARAK": {
+            "password_hash": "$2b$12$25NJXzcnab70lJASZa38ZOhHfsVM989uIdDgHECdQiulzAFmQcKhC",
+            "email": "acharyasmarak23@gmail.com",
+            "otp": "",
+            "otp_expiry": "",
+            "recording_path": "F:/VS CODE SMARAK ACHARYA/Sql",
+            "recording_duration": 10,
+            "reset_attempts": {
+                "date": "",
+                "count": 0
+            },
+            "thresholds": {
+                "face_confidence": 0.62,
+                "weapon_confidence": 0.5,
+                "suspicion_time": 40,
+                "weapon_threshold": 0.66
+            }
+        }
+    },
+    "is_locked": false,
+    "streaming_enabled": true,
+    "camera_streams": {},
+    "face_enabled": true,
+    "weapon_enabled": true,
+    "recording_path": "recordings/",
+    "recording_duration": 60
+}
